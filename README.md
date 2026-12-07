@@ -2,6 +2,8 @@
 
 Personal engineering portfolio showcasing Java backend, full-stack and AI projects, technical skills, education and achievements.
 
+**[Live Portfolio — Visit Website](https://yash-portfolio-am6w5f8er-yash-378a.vercel.app)**
+
 ## Tech stack
 
 React 18 · TypeScript · Vite · Tailwind CSS · Motion · Lucide React
