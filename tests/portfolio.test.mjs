@@ -25,7 +25,7 @@ test("every configured cover, screenshot and resume exists", async () => {
     person.resume,
     "/art/hero.webp",
     ...projects.flatMap((p) => [
-      "/art/" + p.art + ".webp",
+      p.cover || "/art/" + p.art + ".webp",
       ...(p.gallery || []).map((image) => image.src),
     ]),
   ])

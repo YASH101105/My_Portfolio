@@ -3,6 +3,7 @@ export interface Project {
   subtitle: string;
   description: string;
   art: string;
+  cover?: string;
   categories: string[];
   stack: string[];
   status: string;

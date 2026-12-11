@@ -88,6 +88,54 @@ export const journey = [
 ];
 export const projects: Project[] = [
   {
+    title: "DistrictX",
+    subtitle: "Entertainment & experience booking",
+    description:
+      "A full-stack demo for movies, events, restaurant tables and sports courts, with a District-inspired dark interface, interactive cinema previews and a transactional booking engine. Built with free tools; payments and tickets are simulated.",
+    art: "districtx",
+    cover: "/gallery/districtx/discovery.jpg",
+    categories: ["Backend", "Full Stack"],
+    stack: [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "React",
+      "TypeScript",
+      "Spring Security",
+      "Flyway",
+      "Three.js",
+      "Server-Sent Events",
+      "Redis (optional)",
+      "PDFBox",
+      "ZXing",
+    ],
+    status: "Integration-tested demo · runs locally without Docker",
+    repo: "https://github.com/YASH101105/DistricX---Full-Stack",
+    features: [
+      "City/category discovery across 20 city choices, with demo inventory in 10 cities and a separate directory of 46 sourced public cinemas",
+      "Movie seat maps and a procedural 360° auditorium preview, event admissions, dining tables and sports slots",
+      "Expiring holds, live availability refresh, server-priced simulated checkout, coupons, demo gift credit and refunds",
+      "QR/PDF demo tickets, venue-scoped single-use admission, in-app notifications and a durable local notification outbox",
+      "Verified accounts, owner-scoped manager dashboards, venue/menu controls, admin/support tools and audit records",
+      "Tested concurrent bookings, cross-instance idempotency, restart recovery and database backup/restore; no live theatre feed or commercial admission",
+    ],
+    challenge:
+      "Two customers can request the same seat or court through different API instances. PostgreSQL transactions and advisory locks protect availability, while idempotency keys prevent duplicate bookings and refunds. Tests against two independent Java processes verified one winner for competing holds and preserved confirmed seats after a restart. This establishes correctness, not a large-scale throughput claim.",
+    nodes: [
+      ["React client", "City discovery, date and seat selection, accessible forms and a Three.js auditorium preview share the dark booking interface."],
+      ["Spring Boot API", "Validates identity, role, ownership, booking mode and server-calculated prices. Unsupported commercial modes are rejected."],
+      ["PostgreSQL", "Owns inventory, expiring holds, confirmed bookings and simulated refunds. Constraints prevent overlapping resource schedules."],
+      ["Realtime availability", "Server-Sent Events and polling refresh inventory. Optional Redis distributes hints; booking correctness does not depend on it."],
+      ["Tickets & outbox", "ZXing and PDFBox generate demo QR tickets. Assigned verifiers check status and redeem once; an outbox persists local notifications."],
+    ],
+    gallery: [
+      { src: "/gallery/districtx/discovery.jpg", caption: "Saved development screenshot · dark discovery homepage with movies, events, dining and sports" },
+      { src: "/gallery/districtx/seating.jpg", caption: "Saved development screenshot · cinema seat selection and price breakdown using demo inventory" },
+      { src: "/gallery/districtx/cinema360.jpg", caption: "Saved development screenshot · mobile 360° procedural auditorium preview and seat reservation" },
+      { src: "/gallery/districtx/directory.jpg", caption: "Saved development screenshot · sourced Greater Noida cinema directory, separate from demo show inventory" },
+    ],
+  },
+  {
     title: "InvestX",
     subtitle: "Stock trading simulator",
     description:

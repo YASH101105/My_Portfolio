@@ -105,7 +105,7 @@ export default function Projects({ open }: { open: (p: Project) => void }) {
                   loading="lazy"
                   width="960"
                   height="468"
-                  src={"/art/" + p.art + ".webp"}
+                  src={p.cover || "/art/" + p.art + ".webp"}
                   alt=""
                 />
                 <span className="cover-type">

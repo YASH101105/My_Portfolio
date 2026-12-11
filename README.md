@@ -12,6 +12,7 @@ React 18 · TypeScript · Vite · Tailwind CSS · Motion · Lucide React
 
 | Project | Focus |
 | --- | --- |
+| [DistrictX](https://github.com/YASH101105/DistricX---Full-Stack) | Full-stack demo booking for movies, events, dining and sports, with transactional inventory, simulated checkout and QR tickets |
 | [CineMatch AI](https://github.com/YASH101105/CineMatch-AI) | Movie discovery and recommendations using Spring Boot, PostgreSQL and TMDB |
 | [InvestX](https://github.com/YASH101105/InvestX---Groww-Backend) | Educational stock trading simulator with virtual INR and simulated prices |
 | Sanskriti Connect | SIH team design for cultural heritage discovery, including a proposed multilingual RAG assistant |
